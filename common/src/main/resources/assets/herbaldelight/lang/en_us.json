@@ -1,0 +1,57 @@
+{
+  "item.herbaldelight.smart_specs": "Smart Spectacles",
+
+  "item.herbaldelight.green_tea_cup": "Cup of Green Tea",
+  "item.herbaldelight.green_tea_leaf": "Green Tea Leaves",
+  "item.herbaldelight.dried_green_tea_leaf": "Dried Green Tea Leaves",
+  "item.herbaldelight.green_tea_seeds": "Green Tea Plant Seeds",
+
+  "item.herbaldelight.black_tea_cup": "Cup of Black Tea",
+  "item.herbaldelight.black_tea_leaf": "Black Tea Leaves",
+  "item.herbaldelight.dried_black_tea_leaf": "Dried Black Tea Leaves",
+  "item.herbaldelight.black_tea_seeds": "Black Tea Plant Seeds",
+
+  "item.herbaldelight.hibiscus_tea_cup": "Cup of Hibiscus Tea",
+  "item.herbaldelight.hibiscus_tea_leaf": "Hibiscus Flowers",
+  "item.herbaldelight.dried_hibiscus_tea_leaf": "Dried Hibiscus Flowers",
+  "item.herbaldelight.hibiscus_tea_seeds": "Hibiscus Seeds",
+
+  "block.herbaldelight.green_tea_crop": "Green Tea Plant",
+  "block.herbaldelight.black_tea_crop": "Black Tea Plant",
+  "block.herbaldelight.hibiscus_tea_crop": "Hibiscus Tea Plant",
+
+  "block.herbaldelight.green_tea_block": "Block of Green Tea Leaves",
+  "block.herbaldelight.black_tea_block": "Block of Black Tea Leaves",
+  "block.herbaldelight.hibiscus_tea_block": "Block of Hibiscus Flowers",
+
+  "block.herbaldelight.dried_green_tea_block": "Block of Dried Green Tea Leaves",
+  "block.herbaldelight.dried_black_tea_block": "Block of Dried Black Tea Leaves",
+  "block.herbaldelight.dried_hibiscus_tea_block": "Block of Dried Hibiscus Flowers",
+
+  "block.herbaldelight.baked_green_tea_block": "Baked Green Tea Leaves",
+  "block.herbaldelight.baked_green_tea_slab": "Baked Green Tea Leaves Slab",
+  "block.herbaldelight.baked_green_tea_stairs": "Baked Green Tea Leaves Stairs",
+
+  "block.herbaldelight.baked_black_tea_block": "Baked Black Tea Leaves",
+  "block.herbaldelight.baked_black_tea_slab": "Baked Black Tea Leaves Slab",
+  "block.herbaldelight.baked_black_tea_stairs": "Baked Black Tea Leaves Stairs",
+
+  "block.herbaldelight.baked_hibiscus_tea_block": "Baked Hibiscus Flowers",
+  "block.herbaldelight.baked_hibiscus_tea_slab": "Baked Hibiscus Flowers Slab",
+  "block.herbaldelight.baked_hibiscus_tea_stairs": "Baked Hibiscus Flowers Stairs",
+
+  "block.herbaldelight.baked_green_tea_bricks": "Baked Green Tea Leaf Bricks",
+  "block.herbaldelight.baked_green_tea_brick_slab": "Baked Green Tea Leaf Brick Slab",
+  "block.herbaldelight.baked_green_tea_brick_stairs": "Baked Green Tea Leaf Brick Stairs",
+
+  "block.herbaldelight.baked_black_tea_bricks": "Baked Black Tea Leaf Bricks",
+  "block.herbaldelight.baked_black_tea_brick_slab": "Baked Black Tea Leaf Brick Slab",
+  "block.herbaldelight.baked_black_tea_brick_stairs": "Baked Black Tea Leaf Brick Stairs",
+
+  "block.herbaldelight.baked_hibiscus_tea_bricks": "Baked Hibiscus Flower Bricks",
+  "block.herbaldelight.baked_hibiscus_tea_brick_slab": "Baked Hibiscus Flower Brick Slab",
+  "block.herbaldelight.baked_hibiscus_tea_brick_stairs": "Baked Hibiscus Flower Brick Stairs",
+
+
+  "itemgroup.tea": "Herbal Delight"
+}
