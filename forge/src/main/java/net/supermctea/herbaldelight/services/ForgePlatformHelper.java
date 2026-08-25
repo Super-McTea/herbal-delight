@@ -1,4 +1,4 @@
-package net.supermctea.herbaldelight.platform;
+package net.supermctea.herbaldelight.services;
 
 import net.supermctea.herbaldelight.platform.services.IPlatformHelper;
 import net.minecraftforge.fml.ModList;
