@@ -2,6 +2,7 @@ package net.supermctea.herbaldelight.platform.services;
 
 import net.minecraft.core.registries.Registries;
 import net.minecraft.resources.ResourceKey;
+import net.minecraft.resources.ResourceLocation;
 import net.minecraft.world.item.BlockItem;
 import net.minecraft.world.item.CreativeModeTab;
 import net.minecraft.world.item.Item;
@@ -9,10 +10,12 @@ import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.level.ItemLike;
 import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.state.BlockBehaviour;
+import net.minecraft.world.level.storage.loot.LootPool;
 import net.supermctea.herbaldelight.Constants;
 import net.supermctea.herbaldelight.platform.util.BlockItemRegistryHandle;
 import net.supermctea.herbaldelight.platform.util.RegistryHandle;
 
+import java.util.Set;
 import java.util.function.BiFunction;
 import java.util.function.Consumer;
 import java.util.function.Function;
@@ -43,6 +46,10 @@ public interface IRegistryHelper {
     static ResourceKey<Item> itemKey(String name) {
         return ResourceKey.create(Registries.ITEM, Constants.id(name));
     }
+
+
+    void registerLootModifier(ResourceLocation customTable);
+
 
     @FunctionalInterface
     interface CreativeTabOutput {

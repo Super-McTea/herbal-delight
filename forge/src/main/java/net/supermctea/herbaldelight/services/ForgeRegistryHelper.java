@@ -23,6 +23,7 @@ import net.supermctea.herbaldelight.platform.util.RegistryHandle;
 
 import java.util.ArrayList;
 import java.util.List;
+import java.util.Set;
 import java.util.function.BiFunction;
 import java.util.function.Consumer;
 import java.util.function.Function;
@@ -131,5 +132,10 @@ public class ForgeRegistryHelper implements IRegistryHelper {
                 return deferredCreativeModeTab.get();
             }
         };
+    }
+
+    @Override
+    public void registerLootModifier(ResourceLocation customTable) {
+        return;
     }
 }

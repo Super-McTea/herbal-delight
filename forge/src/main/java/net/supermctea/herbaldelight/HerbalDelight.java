@@ -3,6 +3,7 @@ package net.supermctea.herbaldelight;
 import net.minecraftforge.eventbus.api.IEventBus;
 import net.minecraftforge.fml.common.Mod;
 import net.minecraftforge.fml.javafmlmod.FMLJavaModLoadingContext;
+import net.supermctea.herbaldelight.loot.ModLootModifiers;
 import net.supermctea.herbaldelight.services.ForgeRegistryHelper;
 
 @Mod(Constants.MOD_ID)
@@ -23,5 +24,6 @@ public class HerbalDelight {
         CommonClass.init();
 
         ForgeRegistryHelper.register(eventBus);
+        ModLootModifiers.register(eventBus);
     }
 }

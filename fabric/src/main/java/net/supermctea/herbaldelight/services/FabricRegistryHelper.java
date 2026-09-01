@@ -1,6 +1,7 @@
 package net.supermctea.herbaldelight.services;
 
 import net.fabricmc.fabric.api.itemgroup.v1.FabricItemGroup;
+import net.fabricmc.fabric.api.loot.v2.LootTableEvents;
 import net.fabricmc.fabric.api.registry.CompostingChanceRegistry;
 import net.fabricmc.fabric.api.registry.FlammableBlockRegistry;
 import net.minecraft.core.Registry;
@@ -14,10 +15,17 @@ import net.minecraft.world.item.Item;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.state.BlockBehaviour;
+import net.minecraft.world.level.storage.loot.LootPool;
+import net.minecraft.world.level.storage.loot.LootTable;
+import net.minecraft.world.level.storage.loot.entries.LootItem;
+import net.minecraft.world.level.storage.loot.entries.LootPoolEntryContainer;
+import net.minecraft.world.level.storage.loot.entries.LootTableReference;
 import net.supermctea.herbaldelight.Constants;
 import net.supermctea.herbaldelight.platform.services.IRegistryHelper;
 import net.supermctea.herbaldelight.platform.util.RegistryHandle;
 
+import java.util.Collection;
+import java.util.Set;
 import java.util.function.BiFunction;
 import java.util.function.Consumer;
 import java.util.function.Function;
@@ -99,5 +107,19 @@ public class FabricRegistryHelper implements IRegistryHelper {
                 return registered;
             }
         };
+    }
+
+    @Override
+    public void registerLootModifier(ResourceLocation customTable) {
+        LootTableEvents.MODIFY.register(((resourceManager, lootDataManager, resourceLocation, tableBuilder, lootTableSource) -> {
+            ResourceLocation targetTable = new ResourceLocation(Constants.MOD_ID, "put_into_base_game/" + resourceLocation.getPath());
+
+            if (customTable.equals(targetTable)) {
+                Constants.LOG.info(targetTable.toString());
+                tableBuilder.withPool(
+                        LootPool.lootPool()
+                                .add(LootTableReference.lootTableReference(customTable)));
+            }
+        }));
     }
 }
