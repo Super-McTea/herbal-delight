@@ -1,6 +1,6 @@
 {
   "type": "farmersdelight:cooking",
-  "recipe_book_tab": "misc",
+  "recipe_book_tab": "drinks",
   "ingredients": [
     {
       "item": "minecraft:sugar"

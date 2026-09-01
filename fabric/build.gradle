@@ -2,6 +2,13 @@ plugins {
     id 'multiloader-loader'
     id 'fabric-loom'
 }
+
+repositories {
+    maven { url "https://maven.greenhouse.lgbt/releases" } // Farmer's Delight Refabricated
+    maven { url 'https://maven.jamieswhiteshirt.com/libs-release' } // Fabricators of Create
+    maven { url 'https://mvn.devos.one/releases/' } // Fabricators of Create
+}
+
 dependencies {
     minecraft "com.mojang:minecraft:${minecraft_version}"
     mappings loom.layered {
@@ -10,6 +17,9 @@ dependencies {
     }
     modImplementation "net.fabricmc:fabric-loader:${fabric_loader_version}"
     modImplementation "net.fabricmc.fabric-api:fabric-api:${fabric_version}"
+
+    modImplementation "vectorwing:FarmersDelight:${fabric_delight_version}"
+
     implementation group: 'com.google.code.findbugs', name: 'jsr305', version: '3.0.1'
     implementation project(":common")
 }

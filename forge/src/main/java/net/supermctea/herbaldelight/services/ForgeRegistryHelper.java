@@ -9,6 +9,7 @@ import net.minecraft.world.item.Item;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.Blocks;
+import net.minecraft.world.level.block.ComposterBlock;
 import net.minecraft.world.level.block.FireBlock;
 import net.minecraft.world.level.block.state.BlockBehaviour;
 import net.minecraftforge.eventbus.api.IEventBus;
@@ -32,8 +33,9 @@ public class ForgeRegistryHelper implements IRegistryHelper {
     private static final DeferredRegister<Item> ITEMS = DeferredRegister.create(ForgeRegistries.ITEMS, Constants.MOD_ID);
     private static final DeferredRegister<CreativeModeTab> CREATIVE_MODE_TABS = DeferredRegister.create(Registries.CREATIVE_MODE_TAB, Constants.MOD_ID);
     private static final List<FlammableEntry> FLAMMABLE_BLOCKS = new ArrayList<>();
-
     private record FlammableEntry(Supplier<? extends Block> block, int encouragement, int flammability) {}
+    private static final List<CompostableEntry> COMPOSTABLE_BLOCKS = new ArrayList<>();
+    private record CompostableEntry(Supplier<? extends Item> item, float value) {}
 
     public static void register(IEventBus eventBus) {
         BLOCKS.register(eventBus);
@@ -46,12 +48,14 @@ public class ForgeRegistryHelper implements IRegistryHelper {
                FireBlock fireBlock = (FireBlock) Blocks.FIRE;
 
                for (FlammableEntry entry : FLAMMABLE_BLOCKS) {
-
                    fireBlock.setFlammable(entry.block().get(), entry.encouragement(), entry.flammability());
-//                   fireBlock.igniteOdds.put(entry.block().get(), entry.encouragement());
-//                   fireBlock.burnOdds.put(entry.block().get(), entry.flammability());
                }
                FLAMMABLE_BLOCKS.clear();
+
+               for (CompostableEntry entry : COMPOSTABLE_BLOCKS) {
+                   ComposterBlock.COMPOSTABLES.put(entry.item().get(), entry.value());
+               }
+               COMPOSTABLE_BLOCKS.clear();
            });
         });
     }
@@ -98,6 +102,12 @@ public class ForgeRegistryHelper implements IRegistryHelper {
     @Override
     public int registerFlammableBlock(Supplier<? extends Block> block, int encouragement, int flammability) {
         FLAMMABLE_BLOCKS.add(new FlammableEntry(block, encouragement, flammability));
+        return 1;
+    }
+
+    @Override
+    public int registerCompostableItem(Supplier<? extends Item> item, float value) {
+        COMPOSTABLE_BLOCKS.add(new CompostableEntry(item, value));
         return 1;
     }
 

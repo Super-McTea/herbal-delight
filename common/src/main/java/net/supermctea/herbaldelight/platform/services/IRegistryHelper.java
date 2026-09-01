@@ -34,6 +34,8 @@ public interface IRegistryHelper {
 
     int registerFlammableBlock(Supplier<? extends Block> block, int encouragement, int flammability);
 
+    int registerCompostableItem(Supplier<? extends Item> item, float value);
+
     RegistryHandle<CreativeModeTab> registerCreativeTab(String name, String translationKey, Supplier<ItemStack> icon, Consumer<CreativeTabOutput> entries);
     static ResourceKey<Block> blockKey(String name) {
         return ResourceKey.create(Registries.BLOCK, Constants.id(name));

@@ -1,6 +1,7 @@
 package net.supermctea.herbaldelight.services;
 
 import net.fabricmc.fabric.api.itemgroup.v1.FabricItemGroup;
+import net.fabricmc.fabric.api.registry.CompostingChanceRegistry;
 import net.fabricmc.fabric.api.registry.FlammableBlockRegistry;
 import net.minecraft.core.Registry;
 import net.minecraft.core.registries.BuiltInRegistries;
@@ -69,6 +70,12 @@ public class FabricRegistryHelper implements IRegistryHelper {
     @Override
     public int registerFlammableBlock(Supplier<? extends Block> block, int encouragement, int flammability) {
         FlammableBlockRegistry.getDefaultInstance().add(block.get(), encouragement, flammability);
+        return 1;
+    }
+
+    @Override
+    public int registerCompostableItem(Supplier<? extends Item> item, float value) {
+        CompostingChanceRegistry.INSTANCE.add(item.get(), value);
         return 1;
     }
 

@@ -20,5 +20,6 @@
         "east": { "uv": [ 16, 0, 0, 16 ], "texture": "#stem" }
       }
     }
-  ]
+  ],
+  "render_type": "minecraft:cutout_mipped"
 }
