@@ -3,7 +3,7 @@
     "id": "${mod_id}",
     "version": "${version}",
     "name": "${mod_name}",
-    "description": "${description}",
+    "description": "a.k.a McTea's Teas\nA simple extension for Farmer's Delight which adds various teas and their recipes!",
     "authors": [
         "${mod_author}"
     ],
