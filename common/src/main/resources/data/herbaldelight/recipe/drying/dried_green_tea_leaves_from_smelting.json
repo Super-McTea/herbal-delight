@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:smelting",
+  "category": "food",
+  "cookingtime": 200,
+  "experience": 0.1,
+  "ingredient": {
+    "item": "herbaldelight:green_tea_leaf"
+  },
+  "result": {
+    "id": "herbaldelight:dried_green_tea_leaf"
+  }
+}

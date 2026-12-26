@@ -1,5 +1,9 @@
 package net.supermctea.herbaldelight;
 
+import net.supermctea.herbaldelight.block.ModBlocks;
+import net.supermctea.herbaldelight.init.ModCreativeTabs;
+import net.supermctea.herbaldelight.init.ModLootTableModifiers;
+import net.supermctea.herbaldelight.item.ModItems;
 import net.supermctea.herbaldelight.platform.Services;
 import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.world.item.Items;
@@ -27,5 +31,10 @@ public class CommonClass {
 
             Constants.LOG.info("Hello to Herbal Delight!");
         }
+
+        ModItems.load();
+        ModBlocks.load();
+        ModCreativeTabs.load();
+        ModLootTableModifiers.load();
     }
 }

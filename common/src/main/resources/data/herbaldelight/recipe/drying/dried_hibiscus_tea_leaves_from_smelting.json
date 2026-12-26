@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:smelting",
+  "category": "food",
+  "cookingtime": 200,
+  "experience": 0.1,
+  "ingredient": {
+    "item": "herbaldelight:hibiscus_tea_leaf"
+  },
+  "result": {
+    "id": "herbaldelight:dried_hibiscus_tea_leaf"
+  }
+}

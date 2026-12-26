@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": {
+    "item": "herbaldelight:baked_black_tea_block"
+  },
+  "result": {
+    "id": "herbaldelight:baked_black_tea_stairs",
+    "count": 1
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:blasting",
+  "category": "misc",
+  "cookingtime": 100,
+  "experience": 0.1,
+  "group": "baked_black_tea",
+  "ingredient": {
+    "item": "herbaldelight:dried_black_tea_block"
+  },
+  "result": {
+    "id": "herbaldelight:baked_black_tea_block"
+  }
+}

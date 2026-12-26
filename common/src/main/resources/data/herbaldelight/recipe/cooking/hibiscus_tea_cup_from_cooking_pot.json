@@ -1,0 +1,23 @@
+{
+  "type": "farmersdelight:cooking",
+  "experience": 1.0,
+  "recipe_book_tab": "drinks",
+  "ingredients": [
+    {
+      "item": "minecraft:sugar"
+    },
+    {
+      "item": "herbaldelight:dried_hibiscus_tea_leaf"
+    },
+    {
+      "tag": "c:drinks/milk"
+    }
+  ],
+  "result": {
+    "id": "herbaldelight:hibiscus_tea_cup"
+  },
+  "container": {
+    "id": "minecraft:glass_bottle"
+  },
+  "cookingtime": 200
+}

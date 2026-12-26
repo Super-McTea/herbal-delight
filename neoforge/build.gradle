@@ -42,3 +42,7 @@ neoForge {
 }
 
 sourceSets.main.resources { srcDir 'src/generated/resources' }
+
+dependencies {
+    implementation "maven.modrinth:farmers-delight:$neoforge_delight_version"
+}

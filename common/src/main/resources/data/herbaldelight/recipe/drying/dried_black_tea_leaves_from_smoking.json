@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:smoking",
+  "category": "food",
+  "cookingtime": 100,
+  "experience": 0.1,
+  "ingredient": {
+    "item": "herbaldelight:black_tea_leaf"
+  },
+  "result": {
+    "id": "herbaldelight:dried_black_tea_leaf"
+  }
+}

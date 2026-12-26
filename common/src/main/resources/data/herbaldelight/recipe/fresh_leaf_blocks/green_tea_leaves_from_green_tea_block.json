@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "food",
+  "ingredients": [
+    {
+      "item": "herbaldelight:green_tea_block"
+    }
+  ],
+  "result": {
+    "id": "herbaldelight:green_tea_leaf",
+    "count": 9
+  }
+}

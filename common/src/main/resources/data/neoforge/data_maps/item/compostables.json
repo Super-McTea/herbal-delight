@@ -1,0 +1,33 @@
+{
+  "values": {
+    "herbaldelight:black_tea_seeds": {
+      "chance": 0.3
+    },
+    "herbaldelight:green_tea_seeds": {
+      "chance": 0.3
+    },
+    "herbaldelight:hibiscus_tea_seeds": {
+      "chance": 0.3
+    },
+
+    "herbaldelight:black_tea_leaf": {
+      "chance": 0.65
+    },
+    "herbaldelight:green_tea_leaf": {
+      "chance": 0.65
+    },
+    "herbaldelight:hibiscus_tea_leaf": {
+      "chance": 0.65
+    },
+
+    "herbaldelight:dried_black_tea_leaf": {
+      "chance": 0.85
+    },
+    "herbaldelight:dried_green_tea_leaf": {
+      "chance": 0.85
+    },
+    "herbaldelight:dried_hibiscus_tea_leaf": {
+      "chance": 0.85
+    }
+  }
+}
